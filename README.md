@@ -11,13 +11,13 @@ Welcome to **Vehicle Marketplace Pro**, a state-of-the-art, ultra-advanced digit
 | :---: | :---: |
 | ![Home Light](screenshots/home_light.png) | ![Home Dark](screenshots/home_dark.png) |
 
-| 🔍 Search Portal (Faceted Filters) | 📊 Specifications Comparison Matrix (Recharts Radar) |
+| 🔍 Search Portal (Faceted Filters) | 🏎️ Vehicle Details & Loan Visualizer |
 | :---: | :---: |
-| ![Search Portal](screenshots/search_portal.png) | ![Comparison Matrix](screenshots/compare_radar.png) |
+| ![Search Portal](screenshots/search_portal.png) | ![Vehicle Details](screenshots/vehicle_details.png) |
 
-| 🏎️ Vehicle Details & Loan Visualizer | 💼 Dealership CRM Kanban Board |
-| :---: | :---: |
-| ![Vehicle Details](screenshots/vehicle_details.png) | ![Agent CRM Dashboard](screenshots/agent_dashboard.png) |
+| 💼 Dealership CRM Kanban Board |
+| :---: |
+| ![Agent CRM Dashboard](screenshots/agent_dashboard.png) |
 
 ---
 
