@@ -2,6 +2,23 @@
 
 Welcome to **Vehicle Marketplace Pro**, a state-of-the-art, ultra-advanced digital automotive marketplace built with the MERN stack. This platform transcends traditional car listing websites by offering high-end FinTech visualization, AI-driven concierge services, and enterprise-grade CRM tools for dealerships.
 
+
+---
+
+## 📸 Interface Showcase
+
+| ☀️ Home Page (Light Mode) | 🌙 Home Page (Dark Mode) |
+| :---: | :---: |
+| ![Home Light](screenshots/home_light.png) | ![Home Dark](screenshots/home_dark.png) |
+
+| 🔍 Search Portal (Faceted Filters) | 📊 Specifications Comparison Matrix (Recharts Radar) |
+| :---: | :---: |
+| ![Search Portal](screenshots/search_portal.png) | ![Comparison Matrix](screenshots/compare_radar.png) |
+
+| 🏎️ Vehicle Details & Loan Visualizer | 💼 Dealership CRM Kanban Board |
+| :---: | :---: |
+| ![Vehicle Details](screenshots/vehicle_details.png) | ![Agent CRM Dashboard](screenshots/agent_dashboard.png) |
+
 ---
 
 ## ✨ Ultimate Features

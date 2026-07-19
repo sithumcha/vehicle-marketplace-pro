@@ -137,8 +137,8 @@ export const ComparisonMatrix = () => {
             <thead>
               <tr style={{ borderBottom: '1px solid var(--border-glass)' }}>
                 <th style={{ padding: '1.5rem', width: '20%', fontSize: '0.9rem', color: 'var(--text-muted)' }}>Specifications</th>
-                {comparisonData?.vehicles.map((veh) => (
-                  <th key={veh._id} style={{ padding: '1.5rem', width: `${80 / comparisonData.vehicles.length}%` }}>
+                {comparisonData?.vehicles?.map((veh) => (
+                  <th key={veh._id} style={{ padding: '1.5rem', width: `${80 / (comparisonData?.vehicles?.length || 1)}%` }}>
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', position: 'relative' }}>
                       <div style={{ height: '110px', borderRadius: '8px', overflow: 'hidden', border: '1px solid rgba(255,255,255,0.05)' }}>
                         <img src={veh.image} alt={veh.title} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
@@ -213,20 +213,20 @@ export const ComparisonMatrix = () => {
 
               {/* Spacer Header Row for Features */}
               <tr style={{ background: 'rgba(255,255,255,0.01)', borderBottom: '1px solid var(--border-glass)' }}>
-                <td colSpan={comparisonData.vehicles.length + 1} style={{ padding: '1.25rem 1.5rem', fontWeight: '800', fontSize: '0.95rem', color: 'var(--text-primary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+                <td colSpan={(comparisonData?.vehicles?.length || 0) + 1} style={{ padding: '1.25rem 1.5rem', fontWeight: '800', fontSize: '0.95rem', color: 'var(--text-primary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
                   Convenience & Convenience Options
                 </td>
               </tr>
 
               {/* Dynamic checklist rows */}
-              {comparisonData?.featuresMatrix.length === 0 ? (
+              {comparisonData?.featuresMatrix?.length === 0 ? (
                 <tr>
-                  <td colSpan={comparisonData.vehicles.length + 1} style={{ padding: '1.5rem', textAlign: 'center', color: 'var(--text-muted)', fontSize: '0.85rem' }}>
+                  <td colSpan={(comparisonData?.vehicles?.length || 0) + 1} style={{ padding: '1.5rem', textAlign: 'center', color: 'var(--text-muted)', fontSize: '0.85rem' }}>
                     No features available for comparison.
                   </td>
                 </tr>
               ) : (
-                comparisonData.featuresMatrix.map((row) => {
+                comparisonData?.featuresMatrix?.map((row) => {
                   const highlight = highlightDifferences && row.hasDifference;
                   return (
                     <tr 
